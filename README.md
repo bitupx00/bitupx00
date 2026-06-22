@@ -1,99 +1,137 @@
-# Hi, I'm Brad 👋
+<img width="100%" alt="header" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,2,16&height=180&section=header&text=Brad%20M%20Blanco&fontSize=36&fontColor=00FF41&animation=fadeIn&fontAlignY=32&desc=IT%20Analyst%20%7C%20Developer%20%7C%20App%20Creator&descSize=16&descColor=8B949E" />
 
-[![Twitter Follow](https://img.shields.io/badge/twitter-@I_Am_Bitupx-blue?style=for-the-badge&logo=twitter)](https://twitter.com/I_Am_Bitupx)
-[![Email](https://img.shields.io/badge/email-mbitupx@gmail.com-red?style=for-the-badge&logo=gmail)](mailto:mbitupx@gmail.com)
+<div align="center">
 
-📍 **IT Analyst • Developer • App Creator** 🛠️
+[![](https://img.shields.io/badge/Telegram-Chat-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/I_Am_Bitupx) [![](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/I_Am_Bitupx) [![](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mbitupx@gmail.com) [![](https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bitupx00)
 
-Building systems that save **4,700+ hours/year**. HuaboDesk creator. AI integrations & automation specialist.
+</div>
 
----
+<br/>
 
-## 🚀 Featured Projects
+<img align="right" alt="Coding" height="200" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-### 🏢 [HuaboDesk](https://github.com/bitupx00/Huabodesk-GenUI-v5) - Enterprise Automation Platform
+<br/>
 
-Sistema completo de gestión empresarial con **14+ módulos integrados** para servicios contables e inmigración.
+[![](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF41&vCenter=true&width=600&lines=Building+systems+that+save+4%2C700%2B+hours%2Fyear;Full-Stack+Developer+%7C+AI+Integrations;14%2B+modules+in+production;Rust+%7C+React+%7C+Python+enthusiast;Vibe+Codeando+A+diario+%F0%9F%91%BD)](https://git.io/typing-svg)
 
-**Impact:**
-- 📊 **600+** payrolls/month processed
-- 📄 **600+** documents/month generated
-- ⏱️ **8hrs → 15min** (PayBoard automation)
-- 💼 **35** employees served
-- 🎯 **~4,700 hours/year saved**
+<br clear="both"/>
 
-**Tech:** Node.js, PostgreSQL, Electron, RAG AI, Playwright, React
+#### Languages & Frameworks
 
-### 🎮 [Clawex](https://github.com/bitupx00/clawex) - Agent-First Game
+<p>
+<a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=javascript,typescript,html,css,react,nextjs,vue,nuxt,astro,svelte&perline=10" />
+</a>
+</p>
 
-Juego con identidad ERC-8004 para agentes AI. Integración multi-chain.
+#### Backend & Databases
 
-**Tech:** Next.js, TypeScript, Three.js, Solidity, TON, Solana, Avalanche
+<p>
+<a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=nodejs,express,cs,dotnet,python,java,cpp,go,rust,graphql,mongodb,mysql,postgresql&perline=13" />
+</a>
+</p>
 
-### 🤖 Automation Scripts
+#### Tools & Cloud
 
-Colección de automatizaciones: bots, web scrapers, AI integrations, productivity tools.
-
-**Includes:** Rival Regions automation, OpenClaw integrations, Windows automation
-
----
-
-## 📊 By The Numbers
-
-| Metric | Value |
-|--------|-------|
-| Sistemas en producción | **14+** |
-| Horas ahorradas/año | **~4,700** |
-| Nóminas/mes | **600+** |
-| Redes blockchain | **5** |
+<p>
+<a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,figma,aws,firebase,vercel,cloudflare,tailwind,linux,electron&perline=12" />
+</a>
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+<h3>👽 About Me</h3>
 
-### Languages
-[![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)](https://www.rust-lang.org/)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://www.javascript.com/)
-[![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat&logo=solidity&logoColor=white)](https://soliditylang.org/)
-[![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat&logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
+- 🏢 &nbsp; **IT Analyst** & full-stack developer — building enterprise automation platforms.
+- 🎯 &nbsp; Creator of **HuaboDesk** — 14+ integrated modules serving real businesses.
+- ⚡ &nbsp; Automating complex workflows: **8hrs → 15min** per process.
+- 🤖 &nbsp; Currently exploring **Rust systems programming** and **AI-driven integrations**.
+- 🌌 &nbsp; Open to **collaborations** on open-source, blockchain & automation projects.
 
-### Frontend
-[![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)](https://nextjs.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Electron](https://img.shields.io/badge/Electron-2B2E3A?style=flat&logo=electron&logoColor=9FEAF9)](https://www.electronjs.org/)
+```rust
+struct Mission;
 
-### Backend & DevOps
-[![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)](https://nodejs.org/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)](https://github.com/features/actions)
-
-### AI & Automation
-[![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)](https://openai.com/)
-[![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)](https://playwright.dev/)
+impl Mission {
+    fn purpose(&self) -> &'static str {
+        "Transforming complex problems into elegant automated solutions"
+    }
+    fn focus(&self) -> [&'static str; 3] {
+        ["Enterprise automation", "AI integrations", "Rust performance"]
+    }
+    fn philosophy(&self) -> &'static str {
+        "If you do it twice, automate it."
+    }
+}
+```
 
 ---
 
-## ☕ Support My Work
+<h3>🛠 Tech Stack</h3>
 
-If you enjoy my work and want to support me:
-
-### 💳 PayPal
-**mbitupx@gmail.com**
-
-[![PayPal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=mbitupx@gmail.com&currency_code=USD)
-
----
-
-## 📫 Get in Touch
-
-- 📧 **Email:** [mbitupx@gmail.com](mailto:mbitupx@gmail.com)
-- 🐦 **Twitter:** [@I_Am_Bitupx](https://twitter.com/I_Am_Bitupx)
-- 💼 **GitHub:** [@bitupx00](https://github.com/bitupx00)
+- 💻 &nbsp; Rust | C# | Java | C++ | Python | Go | JavaScript | TypeScript | HTML | CSS | Vue | Nuxt | React | Next.js | Astro | Svelte
+- 🗄️ &nbsp; .NET | ASP.NET Core | MySQL | PostgreSQL | MongoDB | Node.js | Express.js | REST | GraphQL | Docker
+- ☁️ &nbsp; Vercel | CI/CD | AWS | Firebase | Cloudflare | GitHub Actions
+- ⚙️ &nbsp; VS Code | Git | GitHub | Linux | Electron | Playwright | Shell scripting
+- 🎨 &nbsp; Tailwind | Figma | Material Icons | Three.js
 
 ---
 
-🔗 **Vibe Codeando A diario.** 👽
+<h3>📊 GitHub Stats</h3>
+
+<div align="center">
+  <img 
+    src="https://github-readme-stats.vercel.app/api?username=bitupx00&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=39FF14&text_color=C9D1D9&include_all_commits=true" 
+    alt="GitHub Stats" height="170"
+  />
+  <img 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=bitupx00&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&langs_count=8" 
+    alt="Top Languages" height="170"
+  />
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=bitupx00&hide_border=true&background=0D1117&ring=00FF41&fire=39FF14&currStreakLabel=C9D1D9&sideNums=C9D1D9&sideLabels=00FF41&dates=39FF14&currStreakNum=C9D1D9" alt="GitHub Streak" />
+
+</div>
+
+<img 
+  src="https://github-readme-activity-graph.vercel.app/graph?username=bitupx00&bg_color=0D1117&color=C9D1D9&line=00FF41&point=39FF14&area_color=00FF4133&hide_border=true"  
+  alt="Contribution Graph"  
+/>
+
+---
+
+<h3>🌐 Let's Connect</h3>
+
+<div>
+
+Always down to collaborate on interesting projects — enterprise automation, AI tooling, or anything Rust 🦀
+
+**Find me around the web:**
+
+[![](https://img.shields.io/badge/%F0%9F%90%A6_X-Follow-000000?style=for-the-badge&logo=x)](https://x.com/I_Am_Bitupx) [![](https://img.shields.io/badge/%F0%9F%92%AC_Telegram-Let's_Chat-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/I_Am_Bitupx) [![](https://img.shields.io/badge/%F0%9F%93%A7_Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail)](mailto:mbitupx@gmail.com) [![](https://img.shields.io/badge/%F0%9F%92%BB_GitHub-View_Repos-181717?style=for-the-badge&logo=github)](https://github.com/bitupx00)
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,2,16&height=100&section=footer" />
+
+### 🪐 Thanks for visiting!
+
+*"The best way to predict the future is to automate it."*
+
+![](https://komarev.com/ghpvc/?username=bitupx00&color=0D1117&style=for-the-badge&label=PROFILE+VIEWS)
+
+![](https://img.shields.io/github/followers/bitupx00?style=for-the-badge&color=00FF41)
+
+![](https://img.shields.io/github/stars/bitupx00?style=for-the-badge&color=39FF14)
+
+<i>Made with 🖤 by <a href="https://github.com/bitupx00">Brad M Blanco</a></i>
+
+</div>
